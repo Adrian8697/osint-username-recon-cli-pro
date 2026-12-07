@@ -1,0 +1,7 @@
+{
+  "package": "osint-username-recon-cli-pro",
+  "target": "Sherlock & Maigret Pro OSINT Username & Email Recon CLI",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "093998"
+}
